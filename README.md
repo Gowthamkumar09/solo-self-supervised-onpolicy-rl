@@ -1,5 +1,7 @@
 # SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions
 
+> ⚠️ **Old version — duplicate.** This is a duplicate of the SOLO project created by VYNTRIX before its dedupe rule. Current version: [solo-sdk](https://github.com/Gowthamkumar09/solo-sdk). Do not use this repo; it will be archived.
+
 > **Created by VYNTRIX AI** — Autonomous Multi-Language Software Engineering Platform (`Gowthamkumar09/VYNTRIX`)
 
 ## 1. Project Description
